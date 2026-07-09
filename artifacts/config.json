@@ -1,0 +1,11 @@
+{
+    "model_name": "HybridRecommender",
+    "version": "1.0",
+    "optimal_alpha": 0.6,
+    "description": "Optimal alpha value derived from Catalog Coverage and Contextual Similarity evaluations.",
+    "artifacts": {
+        "content_similarity": "content_similarity.pkl",
+        "collaborative_filtering": "svd_model.pkl",
+        "movie_metadata": "movies_df.pkl"
+    }
+}

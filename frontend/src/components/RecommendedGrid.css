@@ -1,0 +1,64 @@
+.recommended-grid-container {
+  margin: 40px auto;
+  max-width: 1300px;
+  padding: 0 20px;
+  animation: fadeIn 0.5s ease;
+}
+
+.grid-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: var(--text-main);
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  padding-left: 20px;
+  border-left: 4px solid var(--accent-purple);
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.grid-placeholder {
+  margin: 40px auto;
+  max-width: 800px;
+  padding: 60px 20px;
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  border-radius: 20px;
+}
+
+.grid-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.grid-header .grid-title {
+  margin-bottom: 0;
+}
+
+.alpha-slider-container {
+  padding: 15px 25px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 300px;
+}
+
+.slider-labels {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

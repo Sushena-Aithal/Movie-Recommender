@@ -1,0 +1,19 @@
+# Virtual Environments
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables (Keep API keys secret!)
+.env
+
+# Large Machine Learning Models & Datasets
+*.pkl
+*.csv
+*.dat
+
+# VS Code specific files
+.vscode/
